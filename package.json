@@ -1,0 +1,23 @@
+{
+  "name": "practice-1-crud-ts",
+  "version": "1.0.0",
+  "description": "CRUD operations in TypeScript - Car Dealership Catalog",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "typescript",
+    "crud",
+    "console-app"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
